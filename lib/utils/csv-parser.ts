@@ -2,15 +2,7 @@ import Papa from "papaparse";
 import { channelProfileSchema, type ChannelProfileInput } from "@/lib/validations/channel-profile";
 
 interface CSVRow {
-  profileName?: string;
-  niche?: string;
-  description?: string;
-  keywords?: string;
-  youtube?: string;
-  appLink?: string;
-  instagram?: string;
-  facebook?: string;
-  telegram?: string;
+  [key: string]: string | undefined;
 }
 
 export function parseChannelProfileCSV(csvText: string): ChannelProfileInput {
