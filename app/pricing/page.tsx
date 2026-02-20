@@ -9,7 +9,7 @@ const PLANS = [
   {
     id: "free",
     name: "Free",
-    credits: 4,
+    credits: 10,
     price: 0,
     period: "forever",
     features: [
